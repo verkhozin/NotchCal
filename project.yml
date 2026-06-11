@@ -1,0 +1,31 @@
+name: CalendarFrame
+options:
+  bundleIdPrefix: com.egorandreevich
+  deploymentTarget:
+    macOS: "14.0"
+  developmentLanguage: en
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+
+targets:
+  CalendarFrame:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sources/CalendarFrame
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.egorandreevich.CalendarFrame
+        PRODUCT_NAME: CalendarFrame
+        INFOPLIST_FILE: Resources/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Resources/CalendarFrame.entitlements
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_IDENTITY: "-"
+        DEVELOPMENT_TEAM: ""
+        ENABLE_HARDENED_RUNTIME: YES
+        COMBINE_HIDPI_IMAGES: YES
